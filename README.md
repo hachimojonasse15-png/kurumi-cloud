@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/kurumi-cloud-neon-title.gif" alt="KURUMI CLOUD — animated neon banner" width="100%">
+<img src="kurumi-cloud-neon-title.gif" alt="KURUMI CLOUD — animated neon banner" width="100%">
 
 # 💜 KURUMI CLOUD
 
@@ -14,7 +14,9 @@
 [![TypeScript](https://img.shields.io/badge/TypeScript-Ready-3178c6?style=for-the-badge&logo=typescript)](https://www.typescriptlang.org/)
 [![Firebase](https://img.shields.io/badge/Firebase-Integrated-ffca28?style=for-the-badge&logo=firebase)](https://firebase.google.com/)
 [![Docker](https://img.shields.io/badge/Docker-Panel%20Container-2496ed?style=for-the-badge&logo=docker)](https://www.docker.com/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-bb5cff?style=for-the-badge)](LICENSE)
+[![License: MIT]
+https://img.shields.io/badge/WhatsApp-Contato-25D366?style=for-the-badge&logo=whatsapp&logoColor=white
+(https://img.shields.io/badge/License-MIT-bb5cff?style=for-the-badge)](LICENSE)
 
 </div>
 
