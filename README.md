@@ -1,280 +1,321 @@
-<div align="center"><img src="kurumi-cloud-neon-title.gif" alt="KURUMI CLOUD — Animated Neon Banner" width="100%">💜 KURUMI CLOUD
+<div align="center">
 
-Your Bots. Your Cloud. Your Control.
+<!-- Animação de texto a escrever (neon roxo/rosa) por cima do banner -->
+<a href="https://github.com/Dev|<D/R>/kurumi-cloud">
+  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=28&duration=3200&pause=900&color=BB5CFF&center=true&vCenter=true&width=720&height=70&lines=%F0%9F%92%9C+KURUMI+CLOUD;Your+Bots.+Your+Cloud.+Your+Control.;Gest%C3%A3o+moderna+de+bots+%E2%9C%A8;Hospedagem+pr%C3%B3pria+em+breve+%E2%98%81%EF%B8%8F" alt="KURUMI CLOUD - animação de texto" />
+</a>
 
-Plataforma moderna de gestão e futura hospedagem de bots.
+<img src="kurumi-cloud-neon-title.gif" alt="KURUMI CLOUD — Animated Neon Banner" width="100%">
 
-""STATUS" (https://img.shields.io/badge/STATUS-IN%20DEVELOPMENT-ff2d91?style=for-the-badge)" (#-project-status)
-""Next.js" (https://img.shields.io/badge/Next.js-15-000000?style=for-the-badge&logo=next.js)" (https://nextjs.org/)
-""React" (https://img.shields.io/badge/React-19-149eca?style=for-the-badge&logo=react)" (https://react.dev/)
-""TypeScript" (https://img.shields.io/badge/TypeScript-Ready-3178c6?style=for-the-badge&logo=typescript)" (https://www.typescriptlang.org/)
-""Firebase" (https://img.shields.io/badge/Firebase-Integrated-ffca28?style=for-the-badge&logo=firebase)" (https://firebase.google.com/)
-""Docker" (https://img.shields.io/badge/Docker-Hosting%20Technology-2496ed?style=for-the-badge&logo=docker)" (https://www.docker.com/)
-""License" (https://img.shields.io/badge/LICENSE-MIT-bb5cff?style=for-the-badge)" (LICENSE)
-""WhatsApp" (https://img.shields.io/badge/WhatsApp-CONTACT-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)" (https://wa.me/258870508082)
-""Author" (https://img.shields.io/badge/AUTHOR-Dev%20%3CD%2FR%3E-9b5cff?style=for-the-badge)" (#-author)
+<br>
 
-</div>---
+### 💜 **KURUMI CLOUD**
+**Your Bots. Your Cloud. Your Control.**
 
-🌌 Welcome to KURUMI CLOUD
+*Plataforma moderna de gestão e futura hospedagem de bots.*
 
-A KURUMI CLOUD é uma plataforma em desenvolvimento criada para simplificar a gestão de bots e preparar o caminho para uma infraestrutura própria de hospedagem.
+<br>
 
-O projeto combina uma interface moderna, autenticação de utilizadores e integrações cloud, com uma identidade visual inspirada em anime, tecnologia e neon roxo.
+[![Status](https://img.shields.io/badge/STATUS-IN%20DEVELOPMENT-ff2d91?style=for-the-badge)](#project-status)
+[![License](https://img.shields.io/badge/LICENSE-MIT-bb5cff?style=for-the-badge)](LICENSE)
+[![Author](https://img.shields.io/badge/AUTHOR-Dev%20%3CD%2FR%3E-9b5cff?style=for-the-badge)](#author)
 
-📌 Current Status
+[![Next.js](https://img.shields.io/badge/Next.js-15-000000?style=for-the-badge&logo=next.js)](https://nextjs.org/)
+[![React](https://img.shields.io/badge/React-19-149eca?style=for-the-badge&logo=react)](https://react.dev/)
+[![TypeScript](https://img.shields.io/badge/TypeScript-Ready-3178c6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+[![Firebase](https://img.shields.io/badge/Firebase-Integrated-ffca28?style=for-the-badge&logo=firebase&logoColor=black)](https://firebase.google.com/)
+[![Docker](https://img.shields.io/badge/Docker-Hosting%20Technology-2496ed?style=for-the-badge&logo=docker&logoColor=white)](https://www.docker.com/)
 
-<kbd>IN DEVELOPMENT</kbd>
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-CONTACTO-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/258870508082)
 
-A aplicação possui uma estrutura inicial e integrações em desenvolvimento. A hospedagem real de bots depende de um Hosting Agent separado, que ainda precisa de ser implementado e validado.
-
----
-
-📑 Table of Contents
-
-- "✨ Features" (#-features)
-- "🧰 Technologies" (#-technologies)
-- "🏗️ Project Architecture" (#️-project-architecture)
-- "🚀 Getting Started" (#-getting-started)
-- "🔑 Environment Variables" (#-environment-variables)
-- "🐳 Docker & Hosting" (#-docker--hosting)
-- "🔌 API Reference" (#-api-reference)
-- "🗺️ Roadmap" (#️-roadmap)
-- "🔐 Security" (#-security)
-- "🤝 Contributing" (#-contributing)
-- "👨‍💻 Author" (#-author)
-- "📜 License" (#-license)
+</div>
 
 ---
 
-✨ Features
+<a id="welcome"></a>
+## 🌌 Welcome to KURUMI CLOUD
 
-Feature| Status
-Modern Web Dashboard| Estrutura inicial
-User Authentication| Integração Firebase
-Google Login| Configuração presente
-Instance Management| API inicial
-Application Health API| Rota disponível
-AI Integration| Configuração Gemini
-VPS Infrastructure| Planeada
-Docker Hosting Engine| Por implementar
-Hosting Agent| Por implementar
-Automated Bot Deployment| Planeado
+A **KURUMI CLOUD** é uma plataforma em desenvolvimento criada para simplificar a gestão de bots e preparar o caminho para uma infraestrutura própria de hospedagem.
 
----
+O projeto combina uma interface moderna, autenticação de utilizadores e integrações cloud, com uma identidade visual inspirada em **anime, tecnologia e neon roxo**.
 
-🧰 Technologies
+<a id="project-status"></a>
 
-<div align="center">""Next.js" (https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js)" (https://nextjs.org/)
-""React" (https://img.shields.io/badge/React-149eca?style=for-the-badge&logo=react)" (https://react.dev/)
-""TypeScript" (https://img.shields.io/badge/TypeScript-3178c6?style=for-the-badge&logo=typescript)" (https://www.typescriptlang.org/)
-""Firebase" (https://img.shields.io/badge/Firebase-ffca28?style=for-the-badge&logo=firebase)" (https://firebase.google.com/)
-""Docker" (https://img.shields.io/badge/Docker-2496ed?style=for-the-badge&logo=docker)" (https://www.docker.com/)
-
-</div>- Next.js 15 — Aplicação web e rotas de API.
-- React 19 — Interface e componentes.
-- TypeScript — Tipagem e manutenção do código.
-- Firebase — Autenticação e Firestore.
-- Google Gemini — Integração de inteligência artificial.
-- Docker — Tecnologia prevista para a infraestrutura de hospedagem.
+> [!IMPORTANT]
+> **Estado atual: em desenvolvimento.**
+> A aplicação tem uma estrutura inicial e integrações em desenvolvimento. A hospedagem real de bots depende de um **Hosting Agent** separado, que ainda precisa de ser implementado e validado.
 
 ---
 
-🏗️ Project Architecture
+## 📑 Índice
+
+| | | |
+|---|---|---|
+| [✨ Features](#features) | [🧰 Tecnologias](#technologies) | [🏗️ Arquitetura](#architecture) |
+| [🚀 Começar](#getting-started) | [🔑 Variáveis de ambiente](#environment-variables) | [🐳 Docker & Hosting](#docker--hosting) |
+| [🔌 API](#api-reference) | [🗺️ Roadmap](#roadmap) | [🔐 Segurança](#security) |
+| [🤝 Contribuir](#contributing) | [👨‍💻 Autor](#author) | [📜 Licença](#license) |
+
+---
+
+<a id="features"></a>
+## ✨ Features
+
+| Funcionalidade | Estado |
+|---|---|
+| 🖥️ Painel web moderno | 🟡 Estrutura inicial |
+| 🔐 Autenticação de utilizadores | 🟡 Integração Firebase |
+| 🔑 Login com Google | 🟡 Configuração presente |
+| 🤖 Gestão de instâncias | 🟡 API inicial |
+| ❤️ API de saúde da aplicação | 🟢 Rota disponível |
+| 🧠 Integração com IA | 🟡 Configuração Gemini |
+| ☁️ Infraestrutura VPS | 🔵 Planeada |
+| 🐳 Motor de hospedagem Docker | 🔴 Por implementar |
+| 🛰️ Hosting Agent | 🔴 Por implementar |
+| 🚀 Deploy automático de bots | 🔵 Planeado |
+
+> 🟢 Disponível · 🟡 Em desenvolvimento · 🔵 Planeado · 🔴 Por implementar
+
+---
+
+<a id="technologies"></a>
+## 🧰 Tecnologias
+
+| Tecnologia | Utilização |
+|---|---|
+| **Next.js 15** | Aplicação web e rotas de API |
+| **React 19** | Interface e componentes |
+| **TypeScript** | Tipagem e manutenção do código |
+| **Firebase** | Autenticação e Firestore |
+| **Google Gemini** | Integração de inteligência artificial |
+| **Docker** | Tecnologia prevista para a infraestrutura de hospedagem |
+
+---
+
+<a id="architecture"></a>
+## 🏗️ Arquitetura do projeto
 
 A arquitetura da KURUMI CLOUD está organizada em componentes que serão integrados progressivamente.
 
+```text
 KURUMI-CLOUD/
-│
 ├── app/
 │   └── api/
 │       └── v1/
-│
 ├── lib/
 ├── public/
 ├── assets/
 ├── docs/
-│
 ├── package.json
 ├── .env.example
 ├── .gitignore
 ├── LICENSE
 └── README.md
+```
 
-Nota: Esta é uma representação conceptual das áreas do projeto. Os serviços de VPS, Docker Hosting e Hosting Agent ainda precisam de implementação própria.
+> [!NOTE]
+> Esta é uma representação conceptual das áreas do projeto. Os serviços de **VPS**, **Docker Hosting** e **Hosting Agent** ainda precisam de implementação própria.
 
 ---
 
-🚀 Getting Started
+<a id="getting-started"></a>
+## 🚀 Getting Started
 
-Requirements
-
-Antes de executar o projeto, prepara:
+### ⚙️ Requisitos
 
 - Node.js
 - npm
-- Projeto Firebase configurado, para as funcionalidades que dependem dele.
+- Projeto Firebase configurado (para as funcionalidades que dependem dele)
 
-Installation
+### 📥 Instalação
 
-1. Clone the repository
+**1. Clonar o repositório**
 
+```bash
 git clone https://github.com/SEU-USUARIO/kurumi-cloud.git
+```
 
-2. Enter the project directory
+**2. Entrar na pasta do projeto**
 
+```bash
 cd kurumi-cloud
+```
 
-3. Install dependencies
+**3. Instalar as dependências**
 
+```bash
 npm install
+```
 
-4. Configure environment variables
+**4. Configurar as variáveis de ambiente**
 
-Cria um ficheiro ".env.local" com base no ".env.example".
+Cria um ficheiro `.env.local` com base no `.env.example`.
 
-5. Start development server
+**5. Iniciar o servidor de desenvolvimento**
 
+```bash
 npm run dev
+```
 
-Abre no navegador:
+Abre no navegador: **http://localhost:3000**
 
-http://localhost:3000
+### 🏭 Build de produção
 
-Production Build
-
+```bash
 npm run build
 npm run start
+```
 
 ---
 
-🔑 Environment Variables
+<a id="environment-variables"></a>
+## 🔑 Variáveis de ambiente
 
-O projeto disponibiliza um modelo de configuração com as seguintes variáveis:
+O projeto inclui um modelo de configuração com as seguintes variáveis:
 
-Variable| Description
-"GEMINI_API_KEY"| Chave da API Gemini
-"APP_URL"| Endereço da aplicação
-"HOSTING_AGENT_URL"| Endereço do futuro Hosting Agent
-"HOSTING_AGENT_TOKEN"| Token de comunicação com o agente
+| Variável | Descrição |
+|---|---|
+| `GEMINI_API_KEY` | Chave da API Gemini |
+| `APP_URL` | Endereço da aplicação |
+| `HOSTING_AGENT_URL` | Endereço do futuro Hosting Agent |
+| `HOSTING_AGENT_TOKEN` | Token de comunicação com o agente |
 
-Important: Nunca publiques chaves privadas, passwords ou tokens no repositório.
+> [!CAUTION]
+> **Nunca** publiques chaves privadas, passwords ou tokens no repositório.
 
 ---
 
-🐳 Docker & Hosting
+<a id="docker--hosting"></a>
+## 🐳 Docker & Hosting
 
 A KURUMI CLOUD prevê utilizar Docker para a execução isolada de instâncias de bots.
 
-A infraestrutura planeada inclui:
+<details>
+<summary><b>📋 Infraestrutura planeada (clica para abrir)</b></summary>
 
-- Containers independentes por instância.
-- Limites de CPU e memória.
-- Gestão de processos.
-- Comunicação segura com o Hosting Agent.
-- Integração com servidores VPS.
-- Monitorização das instâncias.
+<br>
 
-Nota: A infraestrutura completa de Docker Hosting e o Hosting Agent ainda não estão implementados. A configuração atual do painel web não deve ser confundida com um motor de hospedagem de bots.
+- 📦 Containers independentes por instância
+- ⚡ Limites de CPU e memória
+- 🧩 Gestão de processos
+- 🔒 Comunicação segura com o Hosting Agent
+- 🖧 Integração com servidores VPS
+- 📊 Monitorização das instâncias
+
+</details>
+
+> [!WARNING]
+> A infraestrutura completa de Docker Hosting e o Hosting Agent **ainda não estão implementados**. A configuração atual do painel web não deve ser confundida com um motor de hospedagem de bots.
 
 ---
 
-🔌 API Reference
+<a id="api-reference"></a>
+## 🔌 API Reference
 
 Rotas iniciais identificadas no código:
 
-Method| Endpoint| Description
-GET| "/api/v1/health"| Verificação do estado da aplicação
-POST| "/api/v1/instances/action"| Encaminhamento inicial de ações de instâncias
+| Método | Endpoint | Descrição |
+|---|---|---|
+| `GET` | `/api/v1/health` | Verificação do estado da aplicação |
+| `POST` | `/api/v1/instances/action` | Encaminhamento inicial de ações de instâncias |
 
-Antes de ligar estas ações a uma VPS pública, é necessário implementar autenticação, autorização, validação da propriedade das instâncias e limites de utilização no servidor.
+> [!WARNING]
+> Antes de ligar estas ações a uma VPS pública, é necessário implementar **autenticação**, **autorização**, **validação da propriedade das instâncias** e **limites de utilização** no servidor.
 
 ---
 
-🗺️ Roadmap
+<a id="roadmap"></a>
+## 🗺️ Roadmap
 
 O desenvolvimento será realizado progressivamente.
 
-- [x] Initial Next.js application.
-- [x] React interface.
-- [x] Initial Firebase integration.
-- [x] Initial API routes.
-- [ ] Melhorar o painel de utilizador.
-- [ ] Rever autenticação e autorização.
-- [ ] Desenvolver o Hosting Agent.
-- [ ] Implementar execução isolada de bots.
-- [ ] Integrar infraestrutura VPS.
-- [ ] Implementar gestão real de containers Docker.
-- [ ] Configurar domínio e HTTPS.
-- [ ] Implementar monitorização e backups.
-- [ ] Validar o período de teste gratuito de 14 dias.
+**✅ Concluído**
+
+- [x] Aplicação Next.js inicial
+- [x] Interface React
+- [x] Integração inicial com Firebase
+- [x] Rotas de API iniciais
+
+**🚧 Próximos passos**
+
+- [ ] Melhorar o painel de utilizador
+- [ ] Rever autenticação e autorização
+- [ ] Desenvolver o Hosting Agent
+- [ ] Implementar execução isolada de bots
+- [ ] Integrar infraestrutura VPS
+- [ ] Implementar gestão real de containers Docker
+- [ ] Configurar domínio e HTTPS
+- [ ] Implementar monitorização e backups
+- [ ] Validar o período de teste gratuito de 14 dias
 
 ---
 
-🔐 Security
+<a id="security"></a>
+## 🔐 Security
 
 A segurança será uma prioridade fundamental da KURUMI CLOUD.
 
-- Autenticação e autorização no servidor.
-- Verificação da propriedade de cada instância.
-- Isolamento de containers.
-- Limites de CPU e memória.
-- Proteção de credenciais e tokens.
-- Comunicação segura entre serviços.
-- HTTPS e firewall.
-- Backups e monitorização.
-- Proibição de comandos arbitrários enviados diretamente pelo navegador.
+- 🛡️ Autenticação e autorização no servidor
+- 👤 Verificação da propriedade de cada instância
+- 📦 Isolamento de containers
+- ⚡ Limites de CPU e memória
+- 🔑 Proteção de credenciais e tokens
+- 🔗 Comunicação segura entre serviços
+- 🌐 HTTPS e firewall
+- 💾 Backups e monitorização
+- 🚫 Proibição de comandos arbitrários enviados diretamente pelo navegador
 
-Para comunicar vulnerabilidades, utiliza um canal privado com os mantenedores.
+> [!TIP]
+> Para comunicar vulnerabilidades, utiliza um **canal privado** com os mantenedores.
 
 ---
 
-🤝 Contributing
+<a id="contributing"></a>
+## 🤝 Contributing
 
 Queres contribuir para a KURUMI CLOUD?
 
-1. Faz um Fork do repositório.
-2. Cria uma nova Branch.
-3. Realiza as tuas alterações.
-4. Testa o código.
-5. Envia um Pull Request com uma descrição clara.
+1. 🍴 Faz um **Fork** do repositório
+2. 🌿 Cria uma nova **Branch**
+3. ✏️ Realiza as tuas alterações
+4. 🧪 Testa o código
+5. 📬 Envia um **Pull Request** com uma descrição clara
 
 Todas as contribuições devem respeitar a licença e os direitos dos recursos utilizados.
 
 ---
 
-👨‍💻 Author
+<a id="author"></a>
+## 👨‍💻 Author
 
-<div align="center">""Developer" (https://img.shields.io/badge/DEVELOPER-Dev%20%3CD%2FR%3E-9b5cff?style=for-the-badge&logo=github)" (https://github.com/)
+<div align="center">
 
-Dev <D/R>
+[![Developer](https://img.shields.io/badge/DEVELOPER-Dev%20%3CD%2FR%3E-9b5cff?style=for-the-badge&logo=github)](https://github.com/Dev|<D/R>)
 
+**Dev &lt;D/R&gt;**
 Founder & Developer of KURUMI CLOUD
 
-Technology • Programming • Cloud • Innovation
+*Technology • Programming • Cloud • Innovation*
 
-""WhatsApp" (https://img.shields.io/badge/CONTACT%20ME-WHATSAPP-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)" (https://wa.me/258870508082)
-
-</div>---
-
-📜 License
-
-Este projeto está disponibilizado sob a MIT License.
-
-Consulta o ficheiro "LICENSE" (LICENSE) para conhecer os termos completos de utilização, modificação e distribuição.
+</div>
 
 ---
 
-<div align="center">💜 KURUMI CLOUD
+<a id="license"></a>
+## 📜 License
 
-Your Bots. Your Cloud. Your Control.
+Este projeto está disponibilizado sob a **MIT License**.
 
-Built for the next generation of bot hosting.
+Consulta o ficheiro [`LICENSE`](LICENSE) para conhecer os termos completos de utilização, modificação e distribuição.
 
-Technology • Cloud • Creativity
+---
 
-Made with dedication by Dev <D/R>
+<div align="center">
 
-""WhatsApp" (https://img.shields.io/badge/WhatsApp-258870508082-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)" (https://wa.me/258870508082)
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=18&duration=4000&pause=1200&color=FF2D91&center=true&vCenter=true&width=600&height=40&lines=%F0%9F%92%9C+KURUMI+CLOUD;Built+for+the+next+generation+of+bot+hosting" alt="KURUMI CLOUD footer" />
+
+**Technology • Cloud • Creativity**
+
+*Made with dedication by Dev &lt;D/R&gt;*
 
 </div>
